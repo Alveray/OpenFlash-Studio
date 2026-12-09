@@ -1,0 +1,6 @@
+{
+  "name": "OpenFlash Studio",
+  "description": "Graphical WebUSB workbench for phone modding, custom ROM flashing, rooting, and automated USB driver installation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
